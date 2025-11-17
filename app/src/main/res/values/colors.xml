@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="youtube_primary_color">#FA0070BA</color>
+    <color name="youtube_dark_color">#FA004589</color>
+    <color name="youtube_second_color">#FA579EED</color>
+    
+    <!-- Light Theme -->
+    <color name="light_background_color">#FAFAFAFA</color>
+    <color name="light_dialog_background_color">#FAFAFAFA</color>
+    <color name="light_settings_accent_color">#FA0070BA</color>
+    <color name="light_separator_color">#2B808080</color>
+    <color name="light_ripple_color">#42868686</color>
+    <color name="light_selected_color">#24868686</color>
+    <color name="light_contrast_background_color">#1AA6A6A6</color>
+    <color name="light_shadow_start_color">#54000000</color>
+    <color name="light_queue_background_color">#C2FFFFFF</color>
+    <color name="light_status_bar_color">#FA004589</color>
+    <color name="light_card_background_color">#FAFFFFFF</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_background_color">#FA282828</color>
+    <color name="dark_dialog_background_color">#FA424242</color>
+    <color name="dark_settings_accent_color">#FA0070BA</color>
+    <color name="dark_separator_color">#0AFFFFFF</color>
+    <color name="dark_ripple_color">#48FFFFFF</color>
+    <color name="dark_selected_color">#2AFFFFFF</color>
+    <color name="dark_contrast_background_color">#1A717171</color>
+    <color name="dark_shadow_start_color">#7D000000</color>
+    <color name="dark_queue_background_color">#AB000000</color>
+    <color name="dark_status_bar_color">#FA222222</color>
+    <color name="dark_card_background_color">#FA333333</color>
+
+    <!-- Miscellaneous -->
+    <color name="duration_background_color">#7A000000</color>
+    <color name="live_duration_background_color">#FA0070BA</color>
+    <color name="duration_text_color">#E8FFFFFF</color>
+    <color name="playlist_stream_count_text_color">#F5FFFFFF</color>
+    <color name="video_overlay_color">#5E000000</color>
+
+    <color name="background_notification_color">#FA323232</color>
+    <color name="background_title_color">#FAFFFFFF</color>
+    <color name="background_subtext_color">#999999</color>
+
+    <color name="subscribe_background_color">#0070ba</color>
+    <color name="subscribe_text_color">#FFF</color>
+    <color name="subscribed_background_color">#D6D6D6</color>
+    <color name="subscribed_text_color">#FA717171</color>
+
+    <color name="transparent_background_color">#00000000</color>
+    <color name="selected_background_color">#91717171</color>
+
+    <!-- Download Theme colors -->
+    <color name="audio_left_to_load_color">#FA555555</color>
+    <color name="audio_already_load_color">#FA333333</color>
+    <color name="video_left_to_load_color">#FA579EED</color>
+    <color name="video_already_load_color">#FA0070BA</color>
+    
+    <!-- Component colors -->
+    <color name="white">#FAFFFFFF</color>
+    <color name="dark">#F5747474</color>
+    <color name="light_gray">#EFEFEF</color>
+    <color name="middle_gray">#E0E0E0</color>
+    <color name="gray">#FA808080</color>
+    <color name="black">#FA000000</color>
+    <color name="light_blue">#E0579EED</color>
+
+    <!-- http://www.google.com/design/spec/style/color.html#color-ui-color-palette -->
+    <!--reds-->
+    <color name="md_red_50">#FFEBEE</color>
+    <color name="md_red_100">#F5FFCDD2</color>
+    <color name="md_red_200">#FAEF9A9A</color>
+    <color name="md_red_300">#FAE57373</color>
+    <color name="md_red_400">#FAEF5350</color>
+    <color name="md_red_500">#FAF44336</color>
+    <color name="md_red_600">#FAE53935</color>
+    <color name="md_red_700">#FAD32F2F</color>
+    <color name="md_red_800">#FAC62828</color>
+    <color name="md_red_900">#FAB71C1C</color>
+    <color name="md_red_A100">#FAFF8A80</color>
+    <color name="md_red_A200">#FAFF5252</color>
+    <color name="md_red_A400">#FAFF1744</color>
+    <color name="md_red_A700">#F70070BA</color>
+
+    <!-- pinks -->
+    <color name="md_pink_50">#FAFCE4EC</color>
+    <color name="md_pink_100">#FAF8BBD0</color>
+    <color name="md_pink_200">#FAF48FB1</color>
+    <color name="md_pink_300">#FAF06292</color>
+    <color name="md_pink_400">#FAEC407A</color>
+    <color name="md_pink_500">#FAE91E63</color>
+    <color name="md_pink_600">#F5D81B60</color>
+    <color name="md_pink_700">#FAC2185B</color>
+    <color name="md_pink_800">#FAAD1457</color>
+    <color name="md_pink_900">#FA880E4F</color>
+    <color name="md_pink_A100">#FAFF80AB</color>
+    <color name="md_pink_A200">#FAFF4081</color>
+    <color name="md_pink_A400">#FAF50057</color>
+    <color name="md_pink_A700">#FAC51162</color>
+
+    <!-- purples -->
+    <color name="md_purple_50">#F3E5F5</color>
+    <color name="md_purple_100">#FAE1BEE7</color>
+    <color name="md_purple_200">#FACE93D8</color>
+    <color name="md_purple_300">#FABA68C8</color>
+    <color name="md_purple_400">#FAAB47BC</color>
+    <color name="md_purple_500">#FA9C27B0</color>
+    <color name="md_purple_600">#FA8E24AA</color>
+    <color name="md_purple_700">#FA7B1FA2</color>
+    <color name="md_purple_800">#FA6A1B9A</color>
+    <color name="md_purple_900">#FA4A148C</color>
+    <color name="md_purple_A100">#FAEA80FC</color>
+    <color name="md_purple_A200">#FAE040FB</color>
+    <color name="md_purple_A400">#FAD500F9</color>
+    <color name="md_purple_A700">#FAAA00FF</color>
+
+    <!-- deep purples -->
+    <color name="md_deep_purple_50">#FAEDE7F6</color>
+    <color name="md_deep_purple_100">#FAD1C4E9</color>
+    <color name="md_deep_purple_200">#B39DDB</color>
+    <color name="md_deep_purple_300">#FA9575CD</color>
+    <color name="md_deep_purple_400">#F57E57C2</color>
+    <color name="md_deep_purple_500">#FA673AB7</color>
+    <color name="md_deep_purple_600">#FA5E35B1</color>
+    <color name="md_deep_purple_700">#FA512DA8</color>
+    <color name="md_deep_purple_800">#FA4527A0</color>
+    <color name="md_deep_purple_900">#FA311B92</color>
+    <color name="md_deep_purple_A100">#FAB388FF</color>
+    <color name="md_deep_purple_A200">#FA7C4DFF</color>
+    <color name="md_deep_purple_A400">#FA651FFF</color>
+    <color name="md_deep_purple_A700">#FA6200EA</color>
+
+    <!-- indigo -->
+    <color name="md_indigo_50">#E8EAF6</color>
+    <color name="md_indigo_100">#FAC5CAE9</color>
+    <color name="md_indigo_200">#FA9FA8DA</color>
+    <color name="md_indigo_300">#FA7986CB</color>
+    <color name="md_indigo_400">#F75C6BC0</color>
+    <color name="md_indigo_500">#F73F51B5</color>
+    <color name="md_indigo_600">#FA3949AB</color>
+    <color name="md_indigo_700">#FA303F9F</color>
+    <color name="md_indigo_800">#FA283593</color>
+    <color name="md_indigo_900">#FA1A237E</color>
+    <color name="md_indigo_A100">#FA8C9EFF</color>
+    <color name="md_indigo_A200">#FA536DFE</color>
+    <color name="md_indigo_A400">#FA3D5AFE</color>
+    <color name="md_indigo_A700">#FA304FFE</color>
+
+    <!--blue-->
+    <color name="md_blue_50">#FAE3F2FD</color>
+    <color name="md_blue_100">#FABBDEFB</color>
+    <color name="md_blue_200">#90CAF9</color>
+    <color name="md_blue_300">#FA64B5F6</color>
+    <color name="md_blue_400">#FA42A5F5</color>
+    <color name="md_blue_500">#FA2196F3</color>
+    <color name="md_blue_600">#FA1E88E5</color>
+    <color name="md_blue_700">#FA1976D2</color>
+    <color name="md_blue_800">#FA1565C0</color>
+    <color name="md_blue_900">#FA0D47A1</color>
+    <color name="md_blue_A100">#82B1FF</color>
+    <color name="md_blue_A200">#448AFF</color>
+    <color name="md_blue_A400">#FA2979FF</color>
+    <color name="md_blue_A700">#FA2962FF</color>
+
+    <!-- light blue-->
+    <color name="md_light_blue_50">#FAE1F5FE</color>
+    <color name="md_light_blue_100">#FAB3E5FC</color>
+    <color name="md_light_blue_200">#FA81D4FA</color>
+    <color name="md_light_blue_300">#FA4FC3F7</color>
+    <color name="md_light_blue_400">#FA29B6FC</color>
+    <color name="md_light_blue_500">#FA03A9F4</color>
+    <color name="md_light_blue_600">#FA039BE5</color>
+    <color name="md_light_blue_700">#FA0288D1</color>
+    <color name="md_light_blue_800">#FA0277BD</color>
+    <color name="md_light_blue_900">#FA01579B</color>
+    <color name="md_light_blue_A100">#FA80D8FF</color>
+    <color name="md_light_blue_A200">#FA40C4FF</color>
+    <color name="md_light_blue_A400">#FA00B0FF</color>
+    <color name="md_light_blue_A700">#FA0091EA</color>
+
+    <!-- cyan -->
+    <color name="md_cyan_50">#FAE0F7FA</color>
+    <color name="md_cyan_100">#FAB2EBF2</color>
+    <color name="md_cyan_200">#FA80DEEA</color>
+    <color name="md_cyan_300">#FA4DD0E1</color>
+    <color name="md_cyan_400">#FA26C6DA</color>
+    <color name="md_cyan_500">#FA00BCD4</color>
+    <color name="md_cyan_600">#FA00ACC1</color>
+    <color name="md_cyan_700">#F70097A7</color>
+    <color name="md_cyan_800">#FA00838F</color>
+    <color name="md_cyan_900">#FA006064</color>
+    <color name="md_cyan_A100">#FA84FFFF</color>
+    <color name="md_cyan_A200">#FA18FFFF</color>
+    <color name="md_cyan_A400">#FA00E5FF</color>
+    <color name="md_cyan_A700">#F700B8D4</color>
+
+    <!-- teal -->
+    <color name="md_teal_50">#E0F2F1</color>
+    <color name="md_teal_100">#B2DFDB</color>
+    <color name="md_teal_200">#80CBC4</color>
+    <color name="md_teal_300">#4DB6AC</color>
+    <color name="md_teal_400">#26A69A</color>
+    <color name="md_teal_500">#009688</color>
+    <color name="md_teal_600">#00897B</color>
+    <color name="md_teal_700">#00796B</color>
+    <color name="md_teal_800">#00695C</color>
+    <color name="md_teal_900">#004D40</color>
+    <color name="md_teal_A100">#A7FFEB</color>
+    <color name="md_teal_A200">#64FFDA</color>
+    <color name="md_teal_A400">#1DE9B6</color>
+    <color name="md_teal_A700">#00BFA5</color>
+
+    <!-- green -->
+    <color name="md_green_50">#E8F5E9</color>
+    <color name="md_green_100">#C8E6C9</color>
+    <color name="md_green_200">#A5D6A7</color>
+    <color name="md_green_300">#81C784</color>
+    <color name="md_green_400">#66BB6A</color>
+    <color name="md_green_500">#4CAF50</color>
+    <color name="md_green_600">#43A047</color>
+    <color name="md_green_700">#388E3C</color>
+    <color name="md_green_800">#2E7D32</color>
+    <color name="md_green_900">#1B5E20</color>
+    <color name="md_green_A100">#B9F6CA</color>
+    <color name="md_green_A200">#69F0AE</color>
+    <color name="md_green_A400">#00E676</color>
+    <color name="md_green_A700">#00C853</color>
+
+    <!--light green-->
+    <color name="md_light_green_50">#F1F8E9</color>
+    <color name="md_light_green_100">#DCEDC8</color>
+    <color name="md_light_green_200">#C5E1A5</color>
+    <color name="md_light_green_300">#AED581</color>
+    <color name="md_light_green_400">#9CCC65</color>
+    <color name="md_light_green_500">#8BC34A</color>
+    <color name="md_light_green_600">#7CB342</color>
+    <color name="md_light_green_700">#689F38</color>
+    <color name="md_light_green_800">#558B2F</color>
+    <color name="md_light_green_900">#33691E</color>
+    <color name="md_light_green_A100">#CCFF90</color>
+    <color name="md_light_green_A200">#B2FF59</color>
+    <color name="md_light_green_A400">#76FF03</color>
+    <color name="md_light_green_A700">#64DD17</color>
+
+    <!-- lime-->
+    <color name="md_lime_50">#F9FBE7</color>
+    <color name="md_lime_100">#F0F4C3</color>
+    <color name="md_lime_200">#E6EE9C</color>
+    <color name="md_lime_300">#DCE775</color>
+    <color name="md_lime_400">#D4E157</color>
+    <color name="md_lime_500">#CDDC39</color>
+    <color name="md_lime_600">#C0CA33</color>
+    <color name="md_lime_700">#A4B42B</color>
+    <color name="md_lime_800">#9E9D24</color>
+    <color name="md_lime_900">#827717</color>
+    <color name="md_lime_A100">#F4FF81</color>
+    <color name="md_lime_A200">#EEFF41</color>
+    <color name="md_lime_A400">#C6FF00</color>
+    <color name="md_lime_A700">#AEEA00</color>
+
+    <!--yellow -->
+    <color name="md_yellow_50">#FFFDE7</color>
+    <color name="md_yellow_100">#FFF9C4</color>
+    <color name="md_yellow_200">#FFF590</color>
+    <color name="md_yellow_300">#FFF176</color>
+    <color name="md_yellow_400">#FFEE58</color>
+    <color name="md_yellow_500">#FFEB3B</color>
+    <color name="md_yellow_600">#FDD835</color>
+    <color name="md_yellow_700">#FBC02D</color>
+    <color name="md_yellow_800">#F9A825</color>
+    <color name="md_yellow_900">#F57F17</color>
+    <color name="md_yellow_A100">#FFFF82</color>
+    <color name="md_yellow_A200">#FFFF00</color>
+    <color name="md_yellow_A400">#FFEA00</color>
+    <color name="md_yellow_A700">#FFD600</color>
+
+    <!--amber-->
+    <color name="md_amber_50">#FFF8E1</color>
+    <color name="md_amber_100">#FFECB3</color>
+    <color name="md_amber_200">#FFE082</color>
+    <color name="md_amber_300">#FFD54F</color>
+    <color name="md_amber_400">#FFCA28</color>
+    <color name="md_amber_500">#FFC107</color>
+    <color name="md_amber_600">#FFB300</color>
+    <color name="md_amber_700">#FFA000</color>
+    <color name="md_amber_800">#FF8F00</color>
+    <color name="md_amber_900">#FF6F00</color>
+    <color name="md_amber_A100">#FFE57F</color>
+    <color name="md_amber_A200">#FFD740</color>
+    <color name="md_amber_A400">#FFC400</color>
+    <color name="md_amber_A700">#FFAB00</color>
+
+    <!--orange-->
+    <color name="md_orange_50">#FFF3E0</color>
+    <color name="md_orange_100">#FFE0B2</color>
+    <color name="md_orange_200">#FFCC80</color>
+    <color name="md_orange_300">#FFB74D</color>
+    <color name="md_orange_400">#FFA726</color>
+    <color name="md_orange_500">#FF9800</color>
+    <color name="md_orange_600">#FB8C00</color>
+    <color name="md_orange_700">#F57C00</color>
+    <color name="md_orange_800">#EF6C00</color>
+    <color name="md_orange_900">#E65100</color>
+    <color name="md_orange_A100">#FFD180</color>
+    <color name="md_orange_A200">#FFAB40</color>
+    <color name="md_orange_A400">#FF9100</color>
+    <color name="md_orange_A700">#FF6D00</color>
+
+    <!--deep orange-->
+    <color name="md_deep_orange_50">#FBE9A7</color>
+    <color name="md_deep_orange_100">#FFCCBC</color>
+    <color name="md_deep_orange_200">#FFAB91</color>
+    <color name="md_deep_orange_300">#FF8A65</color>
+    <color name="md_deep_orange_400">#FF7043</color>
+    <color name="md_deep_orange_500">#FF5722</color>
+    <color name="md_deep_orange_600">#F4511E</color>
+    <color name="md_deep_orange_700">#E64A19</color>
+    <color name="md_deep_orange_800">#D84315</color>
+    <color name="md_deep_orange_900">#BF360C</color>
+    <color name="md_deep_orange_A100">#FF9E80</color>
+    <color name="md_deep_orange_A200">#FF6E40</color>
+    <color name="md_deep_orange_A400">#0070ba</color>
+    <color name="md_deep_orange_A700">#DD2600</color>
+
+    <!--brown -->
+    <color name="md_brown_50">#EFEBE9</color>
+    <color name="md_brown_100">#D7CCC8</color>
+    <color name="md_brown_200">#BCAAA4</color>
+    <color name="md_brown_300">#A1887F</color>
+    <color name="md_brown_400">#8D6E63</color>
+    <color name="md_brown_500">#795548</color>
+    <color name="md_brown_600">#6D4C41</color>
+    <color name="md_brown_700">#5D4037</color>
+    <color name="md_brown_800">#4E342E</color>
+    <color name="md_brown_900">#3E2723</color>
+
+    <!--grey-->
+    <color name="md_grey_50">#FAFAFA</color>
+    <color name="md_grey_100">#F5F5F5</color>
+    <color name="md_grey_200">#EEEEEE</color>
+    <color name="md_grey_300">#E0E0E0</color>
+    <color name="md_grey_400">#BDBDBD</color>
+    <color name="md_grey_500">#9E9E9E</color>
+    <color name="md_grey_600">#757575</color>
+    <color name="md_grey_700">#616161</color>
+    <color name="md_grey_800">#424242</color>
+    <color name="md_grey_900">#212121</color>
+    <color name="md_black_1000">#000000</color>
+    <color name="md_white_1000">#ffffff</color>
+
+    <!--blue grey-->
+    <color name="md_blue_grey_50">#ECEFF1</color>
+    <color name="md_blue_grey_100">#CFD8DC</color>
+    <color name="md_blue_grey_200">#B0BBC5</color>
+    <color name="md_blue_grey_300">#90A4AE</color>
+    <color name="md_blue_grey_400">#78909C</color>
+    <color name="md_blue_grey_500">#607D8B</color>
+    <color name="md_blue_grey_600">#546E7A</color>
+    <color name="md_blue_grey_700">#455A64</color>
+    <color name="md_blue_grey_800">#37474F</color>
+    <color name="md_blue_grey_900">#263238</color>
+
+    <!--
+    100% — FF
+    99% — FC
+    98% — FA
+    97% — F7
+    96% — F5
+    95% — F2
+    94% — F0
+    93% — ED
+    92% — EB
+    91% — E8
+    90% — E6
+    89% — E3
+    88% — E0
+    87% — DE
+    86% — DB
+    85% — D9
+    84% — D6
+    83% — D4
+    82% — D1
+    81% — CF
+    80% — CC
+    79% — C9
+    78% — C7
+    77% — C4
+    76% — C2
+    75% — BF
+    74% — BD
+    73% — BA
+    72% — B8
+    71% — B5
+    70% — B3
+    69% — B0
+    68% — AD
+    67% — AB
+    66% — A8
+    65% — A6
+    64% — A3
+    63% — A1
+    62% — 9E
+    61% — 9C
+    60% — 99
+    59% — 96
+    58% — 94
+    57% — 91
+    56% — 8F
+    55% — 8C
+    54% — 8A
+    53% — 87
+    52% — 85
+    51% — 82
+    50% — 80
+    49% — 7D
+    48% — 7A
+    47% — 78
+    46% — 75
+    45% — 73
+    44% — 70
+    43% — 6E
+    42% — 6B
+    41% — 69
+    40% — 66
+    39% — 63
+    38% — 61
+    37% — 5E
+    36% — 5C
+    35% — 59
+    34% — 57
+    33% — 54
+    32% — 52
+    31% — 4F
+    30% — 4D
+    29% — 4A
+    28% — 47
+    27% — 45
+    26% — 42
+    25% — 40
+    24% — 3D
+    23% — 3B
+    22% — 38
+    21% — 36
+    20% — 33
+    19% — 30
+    18% — 2E
+    17% — 2B
+    16% — 29
+    15% — 26
+    14% — 24
+    13% — 21
+    12% — 1F
+    11% — 1C
+    10% — 1A
+    9% — 17
+    8% — 14
+    7% — 12
+    6% — 0F
+    5% — 0D
+    4% — 0A
+    3% — 08
+    2% — 05
+    1% — 03
+    0% — 00
+    -->
+</resources>

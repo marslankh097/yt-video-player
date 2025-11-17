@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Facebook Ads -->
+    <string name="facebook_ad_banner">532387545650182_532387918983478</string>
+    <string name="facebook_ad_native_banner">532387545650182_532388212316782</string>
+    <string name="facebook_ad_medium_rectangle">532387545650182_532388138983456</string>
+    <string name="facebook_ad_native">532387545650182_532388065650130</string>
+    <string name="facebook_ad_interstitial">532387545650182_532387992316804</string>
+
+    <!-- Google AdMob Ads -->
+    <string name="app_id">ca-app-pub-2624712728869307~9399735539</string>
+    <string name="admob_banner_ad">ca-app-pub-4839303219371260/1342544204</string>
+    <string name="admob_interstitial_ad">ca-app-pub-4839303219371260/9658511327</string>
+    <string name="admob_native_ad">ca-app-pub-4839303219371260/1150972515</string>
+    <string name="admob_app_open_ad">ca-app-pub-4839303219371260/2272482496</string>
+
+    <!-- StartApp Ads -->
+    <!-- Applovin Ads -->
+
+</resources>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "767142803836",
+    "project_id": "oitube-ff76f",
+    "storage_bucket": "oitube-ff76f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767142803836:android:ea067e64dc22b3da1b4cf9",
+        "android_client_info": {
+          "package_name": "com.playTube.oiTubePlayer.oiTuberPlayApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "767142803836-pmc1ea3hjn4g8tlgod56ukd2asq1h4or.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiSAvWoMnZu7KseiykFMYEd2qUpPMq2j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "767142803836-pmc1ea3hjn4g8tlgod56ukd2asq1h4or.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
